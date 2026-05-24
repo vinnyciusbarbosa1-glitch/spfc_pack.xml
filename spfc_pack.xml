@@ -1,5 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pack>
-  <name>SPFC Pack</name>
-  <url>https://raw.githubusercontent.com/vinnyciusbarbosa1-glitch/spfc_pack.xml/main/spfc_pack.xml</url>
+    <packinfo>
+        <name>SPFC Pack</name>
+        <shortname>SPFC</shortname>
+        <version>1.0</version>
+        <author>vinnyciusbarbosa1-glitch</author>
+        <description>São Paulo Futebol Clube Pack for Soccer Manager 2026</description>
+    </packinfo>
+    <teams>
+        <team id="1">
+            <name>São Paulo FC</name>
+            <shortname>SPFC</shortname>
+            <country>Brazil</country>
+            <league>Campeonato Brasileiro</league>
+            <stadium>Morumbi</stadium>
+            <founded>1930</founded>
+        </team>
+    </teams>
+    <players>
+        <!-- Add players here -->
+    </players>
+    <staff>
+        <!-- Add staff here -->
+    </staff>
 </pack>
