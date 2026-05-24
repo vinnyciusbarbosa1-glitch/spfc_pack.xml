@@ -1,26 +1,26 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<pack>
-    <packinfo>
-        <name>SPFC Pack</name>
-        <shortname>SPFC</shortname>
-        <version>1.0</version>
-        <author>vinnyciusbarbosa1-glitch</author>
-        <description>São Paulo Futebol Clube Pack for Soccer Manager 2026</description>
-    </packinfo>
-    <teams>
-        <team id="1">
-            <name>São Paulo FC</name>
-            <shortname>SPFC</shortname>
-            <country>Brazil</country>
-            <league>Campeonato Brasileiro</league>
-            <stadium>Morumbi</stadium>
-            <founded>1930</founded>
-        </team>
-    </teams>
-    <players>
-        <!-- Add players here -->
-    </players>
-    <staff>
-        <!-- Add staff here -->
-    </staff>
-</pack>
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<PackData
+basePack="URL_DO_SUPERPACK"
+name="SPFC Override"
+desc="São Paulo boosted">
+
+<PlayerData>
+
+<P id="1001"
+f="Lucas"
+s="Moura"
+rating="99"
+potential="99"
+/>
+
+<P id="1002"
+f="Jonathan"
+s="Calleri"
+rating="99"
+potential="99"
+/>
+
+</PlayerData>
+
+</PackData>
